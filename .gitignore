@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyTorch / ML artifacts
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+checkpoints/
+weights/
+outputs/
+logs/
+wandb/
+runs/
+
+# Datasets
+data/
+datasets/
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
